@@ -1,0 +1,43 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Production builds
+dist/
+build/
+
+# Deployment
+.vercel/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Editor and temporary files
+.vscode/
+.idea/
+tempCodeRunnerFile.js
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Certificates and private keys
+*.pem
+*.key
+
+# Local development backups
+*.bak
+backups/
+
+# Local database playground
+*.mongodb.js
